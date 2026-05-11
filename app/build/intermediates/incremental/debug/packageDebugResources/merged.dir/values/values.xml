@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_on_primary">#FFFFFF</color>
+    <color name="md_theme_primary">#006A60</color>
+    <color name="md_theme_primary_container">#9EF2E5</color>
+    <color name="md_theme_secondary">#4A635E</color>
+    <string name="app_name">ProyectOne</string>
+    <string name="button_send">Enviar</string>
+    <string name="dialog_button_ok">Aceptar</string>
+    <string name="dialog_message_success">El texto se copió al label correctamente.</string>
+    <string name="dialog_title_success">Éxito</string>
+    <string name="hint_input">Caja de texto</string>
+    <string name="label_placeholder">(El texto aparecerá aquí)</string>
+    <string name="label_title">Escribe un texto y presiona el botón</string>
+    <style name="Theme.ProyectOne" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_primary_container</item>
+        <item name="colorOnPrimary">@color/md_theme_on_primary</item>
+        <item name="colorSecondary">@color/md_theme_secondary</item>
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+    </style>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ProyectOne</string>
+    <string name="label_title">Escribe un texto y presiona el botón</string>
+    <string name="hint_input">Caja de texto</string>
+    <string name="button_send">Enviar</string>
+    <string name="label_placeholder">(El texto aparecerá aquí)</string>
+    <string name="dialog_title_success">Éxito</string>
+    <string name="dialog_message_success">El texto se copió al label correctamente.</string>
+    <string name="dialog_button_ok">Aceptar</string>
+</resources>
