@@ -6,120 +6,118 @@
 6
 7    <uses-sdk
 8        android:minSdkVersion="24"
-9        android:targetSdkVersion="34" />
+9        android:targetSdkVersion="32" />
 10
-11    <permission
-11-->[androidx.core:core:1.12.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/d1e4a685b1001794fbcfe4ee9c157a7e/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
-12        android:name="com.universidad.moviles.proyectone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-12-->[androidx.core:core:1.12.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/d1e4a685b1001794fbcfe4ee9c157a7e/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
-13        android:protectionLevel="signature" />
-13-->[androidx.core:core:1.12.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/d1e4a685b1001794fbcfe4ee9c157a7e/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
-14
-15    <uses-permission android:name="com.universidad.moviles.proyectone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-15-->[androidx.core:core:1.12.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/d1e4a685b1001794fbcfe4ee9c157a7e/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
-15-->[androidx.core:core:1.12.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/d1e4a685b1001794fbcfe4ee9c157a7e/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
-16
-17    <application
-17-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:4:5-19:19
-18        android:allowBackup="true"
-18-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:5:9-35
-19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-19-->[androidx.core:core:1.12.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/d1e4a685b1001794fbcfe4ee9c157a7e/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
-20        android:debuggable="true"
-21        android:extractNativeLibs="false"
-22        android:icon="@drawable/ic_launcher"
-22-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:6:9-45
-23        android:label="@string/app_name"
-23-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:7:9-41
-24        android:roundIcon="@drawable/ic_launcher"
-24-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:8:9-50
-25        android:supportsRtl="true"
-25-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:9:9-35
-26        android:theme="@style/Theme.ProyectOne" >
-26-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:10:9-48
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:4:5-67
+11-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:4:22-64
+12
+13    <application
+13-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:6:5-40:19
+14        android:allowBackup="true"
+14-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:7:9-35
+15        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+15-->[androidx.core:core:1.8.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/6418c0cc63a7c3bfb2d68dd43a32cf6b/transformed/core-1.8.0/AndroidManifest.xml:24:18-86
+16        android:debuggable="true"
+17        android:extractNativeLibs="false"
+18        android:icon="@drawable/ic_launcher"
+18-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:8:9-45
+19        android:label="@string/app_name"
+19-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:9:9-41
+20        android:roundIcon="@drawable/ic_launcher"
+20-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:10:9-50
+21        android:supportsRtl="true"
+21-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:11:9-35
+22        android:theme="@style/Theme.ProyectOne" >
+22-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:12:9-48
+23        <meta-data
+23-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:14:9-16:51
+24            android:name="com.google.android.gms.wearable.capability.message_capability"
+24-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:15:13-89
+25            android:value="/message_capability" />
+25-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:16:13-48
+26
 27        <activity
-27-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:11:9-18:20
+27-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:17:9-25:20
 28            android:name="com.universidad.moviles.proyectone.MainActivity"
-28-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:12:13-41
-29            android:exported="true" >
-29-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:13:13-36
-30            <intent-filter>
-30-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:14:13-17:29
-31                <action android:name="android.intent.action.MAIN" />
-31-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:15:17-69
-31-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:15:25-66
-32
-33                <category android:name="android.intent.category.LAUNCHER" />
-33-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:16:17-77
-33-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:16:27-74
-34            </intent-filter>
-35        </activity>
-36
-37        <provider
-37-->[androidx.emoji2:emoji2:1.2.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/9dba3473c2e7ab91e493b9371a42d8d3/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
-38            android:name="androidx.startup.InitializationProvider"
-38-->[androidx.emoji2:emoji2:1.2.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/9dba3473c2e7ab91e493b9371a42d8d3/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
-39            android:authorities="com.universidad.moviles.proyectone.androidx-startup"
-39-->[androidx.emoji2:emoji2:1.2.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/9dba3473c2e7ab91e493b9371a42d8d3/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
-40            android:exported="false" >
-40-->[androidx.emoji2:emoji2:1.2.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/9dba3473c2e7ab91e493b9371a42d8d3/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
-41            <meta-data
-41-->[androidx.emoji2:emoji2:1.2.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/9dba3473c2e7ab91e493b9371a42d8d3/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
-42                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-42-->[androidx.emoji2:emoji2:1.2.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/9dba3473c2e7ab91e493b9371a42d8d3/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
-43                android:value="androidx.startup" />
-43-->[androidx.emoji2:emoji2:1.2.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/9dba3473c2e7ab91e493b9371a42d8d3/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
-44            <meta-data
-44-->[androidx.lifecycle:lifecycle-process:2.6.1] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/f96262b739e7235dd07a97d871a1b1da/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
-45                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-45-->[androidx.lifecycle:lifecycle-process:2.6.1] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/f96262b739e7235dd07a97d871a1b1da/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
-46                android:value="androidx.startup" />
-46-->[androidx.lifecycle:lifecycle-process:2.6.1] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/f96262b739e7235dd07a97d871a1b1da/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
-47            <meta-data
-47-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
-48                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-48-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
-49                android:value="androidx.startup" />
-49-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
-50        </provider>
-51
-52        <receiver
-52-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
-53            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-53-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
-54            android:directBootAware="false"
-54-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
-55            android:enabled="true"
-55-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
-56            android:exported="true"
-56-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
-57            android:permission="android.permission.DUMP" >
-57-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
-58            <intent-filter>
-58-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
-59                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-59-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
-59-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
-60            </intent-filter>
-61            <intent-filter>
-61-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
-62                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-62-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
-62-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
-63            </intent-filter>
-64            <intent-filter>
-64-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
-65                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-65-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
-65-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
-66            </intent-filter>
-67            <intent-filter>
-67-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
-68                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-68-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
-68-->[androidx.profileinstaller:profileinstaller:1.3.0] /private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/ee77c6148e535550acd02ec4a55fcb7f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
-69            </intent-filter>
-70        </receiver>
+28-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:18:13-41
+29            android:exported="true"
+29-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:19:13-36
+30            android:windowSoftInputMode="adjustResize" >
+30-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:20:13-55
+31            <intent-filter>
+31-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:21:13-24:29
+32                <action android:name="android.intent.action.MAIN" />
+32-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:22:17-69
+32-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:22:25-66
+33
+34                <category android:name="android.intent.category.LAUNCHER" />
+34-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:23:17-77
+34-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:23:27-74
+35            </intent-filter>
+36        </activity>
+37        <activity
+37-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:27:9-31:58
+38            android:name="com.universidad.moviles.proyectone.chat.ChatActivity"
+38-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:28:13-46
+39            android:exported="false"
+39-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:29:13-37
+40            android:label="@string/chat_title_phone"
+40-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:30:13-53
+41            android:windowSoftInputMode="adjustResize" />
+41-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:31:13-55
+42
+43        <service
+43-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:33:9-39:19
+44            android:name="com.universidad.moviles.proyectone.wear.WearMessageService"
+44-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:34:13-52
+45            android:exported="true" >
+45-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:35:13-36
+46            <intent-filter>
+46-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:36:13-38:29
+47                <action android:name="com.google.android.gms.wearable.BIND_LISTENER" />
+47-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:37:17-88
+47-->/Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/app/src/main/AndroidManifest.xml:37:25-85
+48            </intent-filter>
+49        </service>
+50
+51        <activity
+51-->[com.google.android.gms:play-services-base:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/9e095364f6286d9e9e54418eda71e474/transformed/play-services-base-18.0.1/AndroidManifest.xml:20:9-22:45
+52            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+52-->[com.google.android.gms:play-services-base:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/9e095364f6286d9e9e54418eda71e474/transformed/play-services-base-18.0.1/AndroidManifest.xml:20:19-85
+53            android:exported="false"
+53-->[com.google.android.gms:play-services-base:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/9e095364f6286d9e9e54418eda71e474/transformed/play-services-base-18.0.1/AndroidManifest.xml:22:19-43
+54            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+54-->[com.google.android.gms:play-services-base:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/9e095364f6286d9e9e54418eda71e474/transformed/play-services-base-18.0.1/AndroidManifest.xml:21:19-78
+55
+56        <meta-data
+56-->[com.google.android.gms:play-services-basement:18.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/72daf70eeb1810e4ac82863138957869/transformed/play-services-basement-18.0.0/AndroidManifest.xml:21:9-23:69
+57            android:name="com.google.android.gms.version"
+57-->[com.google.android.gms:play-services-basement:18.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/72daf70eeb1810e4ac82863138957869/transformed/play-services-basement-18.0.0/AndroidManifest.xml:22:13-58
+58            android:value="@integer/google_play_services_version" />
+58-->[com.google.android.gms:play-services-basement:18.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/72daf70eeb1810e4ac82863138957869/transformed/play-services-basement-18.0.0/AndroidManifest.xml:23:13-66
+59
+60        <provider
+60-->[androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:26:9-34:20
+61            android:name="androidx.startup.InitializationProvider"
+61-->[androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:27:13-67
+62            android:authorities="com.universidad.moviles.proyectone.androidx-startup"
+62-->[androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:28:13-68
+63            android:exported="false" >
+63-->[androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:29:13-37
+64            <meta-data
+64-->[androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:31:13-33:52
+65                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+65-->[androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:32:17-75
+66                android:value="androidx.startup" />
+66-->[androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:33:17-49
+67            <meta-data
+67-->[androidx.lifecycle:lifecycle-process:2.4.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e7194f86fcb1e7dce91f96e3e1e30423/transformed/lifecycle-process-2.4.0/AndroidManifest.xml:31:13-33:52
+68                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+68-->[androidx.lifecycle:lifecycle-process:2.4.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e7194f86fcb1e7dce91f96e3e1e30423/transformed/lifecycle-process-2.4.0/AndroidManifest.xml:32:17-78
+69                android:value="androidx.startup" />
+69-->[androidx.lifecycle:lifecycle-process:2.4.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e7194f86fcb1e7dce91f96e3e1e30423/transformed/lifecycle-process-2.4.0/AndroidManifest.xml:33:17-49
+70        </provider>
 71    </application>
 72
 73</manifest>

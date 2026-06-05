@@ -1,10 +1,30 @@
 [
     {
-        "merged": "com.universidad.moviles.proyectone.app-merged_res-4:/layout_activity_main.xml.flat",
-        "source": "com.universidad.moviles.proyectone.app-main-6:/layout/activity_main.xml"
+        "merged": "com.universidad.moviles.proyectone.app-merged_res-27:/drawable_bg_chat_received.xml.flat",
+        "source": "com.universidad.moviles.proyectone.app-main-29:/drawable/bg_chat_received.xml"
     },
     {
-        "merged": "com.universidad.moviles.proyectone.app-merged_res-4:/drawable_ic_launcher.xml.flat",
-        "source": "com.universidad.moviles.proyectone.app-main-6:/drawable/ic_launcher.xml"
+        "merged": "com.universidad.moviles.proyectone.app-merged_res-27:/drawable_bg_chat_sent.xml.flat",
+        "source": "com.universidad.moviles.proyectone.app-main-29:/drawable/bg_chat_sent.xml"
+    },
+    {
+        "merged": "com.universidad.moviles.proyectone.app-merged_res-27:/layout_activity_main.xml.flat",
+        "source": "com.universidad.moviles.proyectone.app-main-29:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.universidad.moviles.proyectone.app-merged_res-27:/layout_item_chat_sent.xml.flat",
+        "source": "com.universidad.moviles.proyectone.app-main-29:/layout/item_chat_sent.xml"
+    },
+    {
+        "merged": "com.universidad.moviles.proyectone.app-merged_res-27:/drawable_ic_launcher.xml.flat",
+        "source": "com.universidad.moviles.proyectone.app-main-29:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.universidad.moviles.proyectone.app-merged_res-27:/layout_item_chat_received.xml.flat",
+        "source": "com.universidad.moviles.proyectone.app-main-29:/layout/item_chat_received.xml"
+    },
+    {
+        "merged": "com.universidad.moviles.proyectone.app-merged_res-27:/layout_activity_chat.xml.flat",
+        "source": "com.universidad.moviles.proyectone.app-main-29:/layout/activity_chat.xml"
     }
 ]

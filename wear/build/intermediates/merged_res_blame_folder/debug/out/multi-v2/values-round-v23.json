@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.universidad.moviles.proyectone.wear-mergeDebugResources-27:/values-round-v23/values-round-v23.xml",
+            "map": [
+                {
+                    "source": "/Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/697f4848acb1f4508116e9d0702139c0/transformed/wear-1.2.0/res/values-round-v23/values-round-v23.xml",
+                    "from": {
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,118,204",
+                        "endColumns": "62,85,79",
+                        "endOffsets": "113,199,279"
+                    }
+                }
+            ]
+        }
+    ]
+}

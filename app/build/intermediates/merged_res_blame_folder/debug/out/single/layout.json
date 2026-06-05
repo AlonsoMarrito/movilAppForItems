@@ -1,6 +1,18 @@
 [
     {
-        "merged": "com.universidad.moviles.proyectone.app-mergeDebugResources-3:/layout/activity_main.xml",
-        "source": "com.universidad.moviles.proyectone.app-main-6:/layout/activity_main.xml"
+        "merged": "com.universidad.moviles.proyectone.app-mergeDebugResources-26:/layout/activity_chat.xml",
+        "source": "com.universidad.moviles.proyectone.app-main-29:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "com.universidad.moviles.proyectone.app-mergeDebugResources-26:/layout/item_chat_received.xml",
+        "source": "com.universidad.moviles.proyectone.app-main-29:/layout/item_chat_received.xml"
+    },
+    {
+        "merged": "com.universidad.moviles.proyectone.app-mergeDebugResources-26:/layout/item_chat_sent.xml",
+        "source": "com.universidad.moviles.proyectone.app-main-29:/layout/item_chat_sent.xml"
+    },
+    {
+        "merged": "com.universidad.moviles.proyectone.app-mergeDebugResources-26:/layout/activity_main.xml",
+        "source": "com.universidad.moviles.proyectone.app-main-29:/layout/activity_main.xml"
     }
 ]

@@ -1,0 +1,38 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.universidad.moviles.proyectone.wear-mergeDebugResources-27:/values-v24/values-v24.xml",
+            "map": [
+                {
+                    "source": "/Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/697f4848acb1f4508116e9d0702139c0/transformed/wear-1.2.0/res/values-v24/values-v24.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "14",
+                        "endColumns": "12",
+                        "endOffsets": "929"
+                    },
+                    "to": {
+                        "startLines": "4",
+                        "startColumns": "4",
+                        "startOffsets": "347",
+                        "endLines": "16",
+                        "endColumns": "12",
+                        "endOffsets": "1221"
+                    }
+                },
+                {
+                    "source": "/Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/323fe7bc867a5cfc4dd07e6b5c563700/transformed/appcompat-1.4.2/res/values-v24/values-v24.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,212",
+                        "endColumns": "156,134",
+                        "endOffsets": "207,342"
+                    }
+                }
+            ]
+        }
+    ]
+}

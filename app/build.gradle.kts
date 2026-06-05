@@ -5,12 +5,12 @@ plugins {
 
 android {
     namespace = "com.universidad.moviles.proyectone"
-    compileSdk = 34
+    compileSdk = 32
 
     defaultConfig {
         applicationId = "com.universidad.moviles.proyectone"
         minSdk = 24
-        targetSdk = 34
+        targetSdk = 32
         versionCode = 1
         versionName = "1.0"
     }
@@ -40,8 +40,10 @@ android {
 }
 
 dependencies {
-    implementation("androidx.core:core-ktx:1.12.0")
-    implementation("androidx.appcompat:appcompat:1.6.1")
-    implementation("com.google.android.material:material:1.11.0")
+    implementation("androidx.core:core-ktx:1.8.0")
+    implementation("androidx.appcompat:appcompat:1.4.2")
+    implementation("com.google.android.material:material:1.6.1")
     implementation("androidx.constraintlayout:constraintlayout:2.1.4")
+    implementation("androidx.recyclerview:recyclerview:1.2.1")
+    implementation("com.google.android.gms:play-services-wearable:18.0.0")
 }

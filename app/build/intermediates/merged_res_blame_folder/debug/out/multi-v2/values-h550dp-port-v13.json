@@ -1,16 +1,16 @@
 {
     "logs": [
         {
-            "outputFile": "com.universidad.moviles.proyectone.app-mergeDebugResources-2:/values-h550dp-port-v13/values-h550dp-port-v13.xml",
+            "outputFile": "com.universidad.moviles.proyectone.app-mergeDebugResources-25:/values-h550dp-port-v13/values-h550dp-port-v13.xml",
             "map": [
                 {
-                    "source": "/private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/56af212e940d1f2bde023f0cf7bfa9c5/transformed/material-1.11.0/res/values-h550dp-port-v13/values-h550dp-port-v13.xml",
+                    "source": "/Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/7484a0f9d816ae4ef5ca8a38bfb55654/transformed/material-1.6.1/res/values-h550dp-port-v13/values-h550dp-port-v13.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
                         "startOffsets": "55",
-                        "endColumns": "64",
-                        "endOffsets": "115"
+                        "endColumns": "76",
+                        "endOffsets": "127"
                     }
                 }
             ]

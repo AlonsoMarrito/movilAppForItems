@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ProyectOne Reloj</string>
+    <string name="label_title">ProyectOne Reloj</string>
+    <string name="hint_input">Caja de texto</string>
+    <string name="button_send">Enviar</string>
+    <string name="label_placeholder">(El texto aparecerá aquí)</string>
+    <string name="dialog_title_success">Éxito</string>
+    <string name="dialog_message_success">Esto es lo que escribiste:\n\n%1$s</string>
+    <string name="dialog_message_empty">No escribiste nada. El cuadro de texto quedó vacío.</string>
+    <string name="dialog_button_ok">Aceptar</string>
+    <string name="menu_title">ProyectOne Reloj</string>
+    <string name="button_chat">Chat con celular</string>
+    <string name="button_sensor">Activar sensor</string>
+    <string name="button_sonido">Sonar y brillar</string>
+    <string name="button_sonido_brillo">Sonar y brillar</string>
+    <string name="button_reconnect">Reintentar conexión</string>
+    <string name="sensor_stopped">Sensor detenido</string>
+    <string name="sensor_title">Oximetría</string>
+    <string name="sensor_hint">Pulsa activar sensor</string>
+    <string name="sonido_title">Sonido y brillo</string>
+    <string name="sonido_hint">Pulsa para sonido y flash</string>
+    <string name="connection_checking">Verificando conexión…</string>
+    <string name="connection_ok">Conectado: %1$s</string>
+    <string name="connection_fail">Sin conexión: %1$s</string>
+    <string name="button_vista_secundaria">Vista secundaria</string>
+    <string name="titulo_vista_secundaria">Vista secundaria</string>
+    <string name="button_prueba">Botón Prueba</string>
+    <string name="prueba_texto_inicial">Pantalla de prueba</string>
+    <string name="prueba_texto_actualizado">Texto actualizado desde Prueba</string>
+    <string name="button_regresar">Regresar</string>
+    <string name="button_sonido_mensaje">Sonido de mensaje</string>
+    <string name="prueba_sonido_reproducido">Sonido reproducido</string>
+    <string name="chat_title_watch">Chat con celular</string>
+    <string name="chat_hint">Mensaje…</string>
+    <string name="chat_send">Enviar</string>
+    <string name="chat_empty">Escribe un mensaje</string>
+    <string name="chat_sender_phone">Celular</string>
+    <string name="chat_welcome_watch">Chat listo. Escribe al celular.</string>
+    <string name="chat_not_connected">Sin conexión: %1$s</string>
+    <string name="button_oximetria">Activar oximetría</string>
+    <string name="oximetria_leyendo">Leyendo oximetría…</string>
+    <string name="oximetria_esperando">Coloca el reloj en la muñeca o activa el sensor virtual</string>
+    <string name="oximetria_resultado">SpO2: %1$d%% | Pulso: %2$d bpm</string>
+    <string name="oximetria_sin_sensor">Sensor no disponible en este dispositivo</string>
+    <string name="oximetria_permiso_denegado">Permiso de sensores corporales denegado</string>
+</resources>

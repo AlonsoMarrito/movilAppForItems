@@ -16,3 +16,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "ProyectOne"
 include(":app")
+include(":wear")

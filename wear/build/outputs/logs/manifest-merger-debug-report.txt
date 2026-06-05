@@ -1,0 +1,336 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:2:1-73:12
+INJECTED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:2:1-73:12
+INJECTED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:2:1-73:12
+INJECTED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:2:1-73:12
+MERGED from [androidx.databinding:viewbinding:8.2.2] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/d64262d30dfd028fefb0db007e75e64f/transformed/viewbinding-8.2.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/a1c5e08825da8b3508fd7a457a086ebc/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.4.2] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/323fe7bc867a5cfc4dd07e6b5c563700/transformed/appcompat-1.4.2/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.wear:wear:1.2.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/697f4848acb1f4508116e9d0702139c0/transformed/wear-1.2.0/AndroidManifest.xml:17:1-30:12
+MERGED from [com.google.android.gms:play-services-wearable:18.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/14c47c745e6ea19546efa6703c8a82fb/transformed/play-services-wearable-18.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/9e095364f6286d9e9e54418eda71e474/transformed/play-services-base-18.0.1/AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e4c814792066f1fc7dd542b8fc3bde0b/transformed/play-services-tasks-18.0.1/AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/72daf70eeb1810e4ac82863138957869/transformed/play-services-basement-18.0.0/AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e2913d16079ecd795d35ebd21770d0ec/transformed/fragment-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.6.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/75d34ee0f7c46dc772ee671b0d9f9a57/transformed/activity-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.6.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/c03b5711d1b92c148ef97493df50e21c/transformed/activity-ktx-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/29f945a3b317c2da451831f38b3692b1/transformed/lifecycle-viewmodel-ktx-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/06715fd874cd9812eceab5de0c10c233/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/8318a1eeb4f13bf55dba248326b66acb/transformed/lifecycle-viewmodel-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e0b7468f2945c0527a272904f82a04d3/transformed/lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core-ktx:1.8.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/86d2ddf12eec971b3e991fdd5871c5ee/transformed/core-ktx-1.8.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/a78a707ccdf61b56b0be188427d0558c/transformed/lifecycle-runtime-ktx-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/6d5ebfdb881d25b4a4a2acc0b9121d3e/transformed/savedstate-ktx-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.savedstate:savedstate:1.2.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/0dd9f492afb8a50a86e359f5d6acda9d/transformed/savedstate-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/a095b535d8c541c6e44f2bffccf6fb84/transformed/recyclerview-1.2.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.4.2] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/b05c470d3f4feac9e543df2e79ff55e6/transformed/appcompat-resources-1.4.2/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/f8f8e7992511073ca5292378ea5bd88e/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/d6e44a7b85459281231290342cc724a7/transformed/emoji2-views-helper-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:17:1-37:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/5d00fb896e587e055a50eafb297803c5/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/500766e79ad040e96a8c6ec6afac8a4b/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/78db6909d82b12371cea03b28eb45213/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/b32a1958faa0268f872a3ca4a69a0815/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/269866e44f1679704c05a22004bd96f5/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.8.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/6418c0cc63a7c3bfb2d68dd43a32cf6b/transformed/core-1.8.0/AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/85968db88edcf3bb1a8ca9d1d120de35/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e44061604b05eec77adf483bffd85fb0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e7194f86fcb1e7dce91f96e3e1e30423/transformed/lifecycle-process-2.4.0/AndroidManifest.xml:17:1-37:12
+MERGED from [androidx.startup:startup-runtime:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/89e23446302fe8d2b7b44a28e00a4b08/transformed/startup-runtime-1.0.0/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/bec4a5db1de597c1cffd185ee9ef7016/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/f60ad24a5263459a58e7bae861b48a44/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/a633dfd89b1ce59c4cdd4a023ab51426/transformed/lifecycle-livedata-core-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/166d8944c3d75b1cff8bb276f6429e6b/transformed/core-runtime-2.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/d83189a816d932a46931c06bc672e412/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/06c0de05be1d7b07fa7c8604eba58308/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.1.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e55619f778647f1259a7caa718355443/transformed/annotation-experimental-1.1.0/AndroidManifest.xml:17:1-24:12
+	package
+		INJECTED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.BLUETOOTH
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:4:5-68
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:4:22-65
+uses-permission#android.permission.BLUETOOTH_ADMIN
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:5:5-74
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:5:22-71
+uses-permission#android.permission.BODY_SENSORS
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:6:5-71
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:6:22-68
+uses-permission#android.permission.INTERNET
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:7:22-64
+uses-feature#android.hardware.type.watch
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:9:5-64
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:9:19-61
+uses-feature#android.hardware.sensor.heartrate
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:10:5-12:36
+	android:required
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:12:9-33
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:11:9-57
+application
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:14:5-71:19
+INJECTED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:14:5-71:19
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/a1c5e08825da8b3508fd7a457a086ebc/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/a1c5e08825da8b3508fd7a457a086ebc/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.wear:wear:1.2.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/697f4848acb1f4508116e9d0702139c0/transformed/wear-1.2.0/AndroidManifest.xml:24:5-28:19
+MERGED from [androidx.wear:wear:1.2.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/697f4848acb1f4508116e9d0702139c0/transformed/wear-1.2.0/AndroidManifest.xml:24:5-28:19
+MERGED from [com.google.android.gms:play-services-wearable:18.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/14c47c745e6ea19546efa6703c8a82fb/transformed/play-services-wearable-18.0.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-wearable:18.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/14c47c745e6ea19546efa6703c8a82fb/transformed/play-services-wearable-18.0.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/9e095364f6286d9e9e54418eda71e474/transformed/play-services-base-18.0.1/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/9e095364f6286d9e9e54418eda71e474/transformed/play-services-base-18.0.1/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e4c814792066f1fc7dd542b8fc3bde0b/transformed/play-services-tasks-18.0.1/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e4c814792066f1fc7dd542b8fc3bde0b/transformed/play-services-tasks-18.0.1/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/72daf70eeb1810e4ac82863138957869/transformed/play-services-basement-18.0.0/AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/72daf70eeb1810e4ac82863138957869/transformed/play-services-basement-18.0.0/AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:25:5-35:19
+MERGED from [androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:25:5-35:19
+MERGED from [androidx.core:core:1.8.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/6418c0cc63a7c3bfb2d68dd43a32cf6b/transformed/core-1.8.0/AndroidManifest.xml:24:5-89
+MERGED from [androidx.core:core:1.8.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/6418c0cc63a7c3bfb2d68dd43a32cf6b/transformed/core-1.8.0/AndroidManifest.xml:24:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e44061604b05eec77adf483bffd85fb0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e44061604b05eec77adf483bffd85fb0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e7194f86fcb1e7dce91f96e3e1e30423/transformed/lifecycle-process-2.4.0/AndroidManifest.xml:25:5-35:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e7194f86fcb1e7dce91f96e3e1e30423/transformed/lifecycle-process-2.4.0/AndroidManifest.xml:25:5-35:19
+MERGED from [androidx.startup:startup-runtime:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/89e23446302fe8d2b7b44a28e00a4b08/transformed/startup-runtime-1.0.0/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/89e23446302fe8d2b7b44a28e00a4b08/transformed/startup-runtime-1.0.0/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.8.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/6418c0cc63a7c3bfb2d68dd43a32cf6b/transformed/core-1.8.0/AndroidManifest.xml:24:18-86
+	android:supportsRtl
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:19:9-35
+	android:label
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:17:9-41
+	android:roundIcon
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:18:9-50
+	android:icon
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:16:9-45
+	android:allowBackup
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:15:9-35
+	android:theme
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:20:9-52
+uses-library#com.google.android.wearable
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:22:9-24:40
+MERGED from [androidx.wear:wear:1.2.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/697f4848acb1f4508116e9d0702139c0/transformed/wear-1.2.0/AndroidManifest.xml:25:9-27:40
+MERGED from [androidx.wear:wear:1.2.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/697f4848acb1f4508116e9d0702139c0/transformed/wear-1.2.0/AndroidManifest.xml:25:9-27:40
+	android:required
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:24:13-37
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:23:13-55
+meta-data#com.google.android.wearable.standalone
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:26:9-28:36
+	android:value
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:28:13-33
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:27:13-66
+meta-data#com.google.android.gms.wearable.capability.message_capability
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:30:9-32:51
+	android:value
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:32:13-48
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:31:13-89
+activity#com.universidad.moviles.proyectone.wear.MainActivity
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:34:9-43:20
+	android:label
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:37:13-45
+	android:exported
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:36:13-36
+	android:theme
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:38:13-56
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:35:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:39:13-42:29
+action#android.intent.action.MAIN
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:40:17-69
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:40:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:41:17-77
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:41:27-74
+activity#com.universidad.moviles.proyectone.wear.chat.ChatActivity
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:45:9-50:58
+	android:label
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:48:13-53
+	android:windowSoftInputMode
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:50:13-55
+	android:exported
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:47:13-37
+	android:theme
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:49:13-56
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:46:13-46
+activity#com.universidad.moviles.proyectone.wear.presentation.SensorActivity
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:52:9-56:59
+	android:label
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:55:13-49
+	android:exported
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:54:13-37
+	android:theme
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:56:13-56
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:53:13-56
+activity#com.universidad.moviles.proyectone.wear.presentation.SonidoActivity
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:58:9-62:59
+	android:label
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:61:13-49
+	android:exported
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:60:13-37
+	android:theme
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:62:13-56
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:59:13-56
+service#com.universidad.moviles.proyectone.wear.wearable.WearMessageService
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:64:9-70:19
+	android:exported
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:66:13-36
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:65:13-56
+intent-filter#action:name:com.google.android.gms.wearable.BIND_LISTENER
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:67:13-69:29
+action#com.google.android.gms.wearable.BIND_LISTENER
+ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:68:17-88
+	android:name
+		ADDED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml:68:25-85
+uses-sdk
+INJECTED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml
+INJECTED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.2.2] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/d64262d30dfd028fefb0db007e75e64f/transformed/viewbinding-8.2.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.2.2] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/d64262d30dfd028fefb0db007e75e64f/transformed/viewbinding-8.2.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/a1c5e08825da8b3508fd7a457a086ebc/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/a1c5e08825da8b3508fd7a457a086ebc/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.4.2] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/323fe7bc867a5cfc4dd07e6b5c563700/transformed/appcompat-1.4.2/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.4.2] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/323fe7bc867a5cfc4dd07e6b5c563700/transformed/appcompat-1.4.2/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.wear:wear:1.2.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/697f4848acb1f4508116e9d0702139c0/transformed/wear-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.wear:wear:1.2.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/697f4848acb1f4508116e9d0702139c0/transformed/wear-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-wearable:18.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/14c47c745e6ea19546efa6703c8a82fb/transformed/play-services-wearable-18.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-wearable:18.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/14c47c745e6ea19546efa6703c8a82fb/transformed/play-services-wearable-18.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/9e095364f6286d9e9e54418eda71e474/transformed/play-services-base-18.0.1/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/9e095364f6286d9e9e54418eda71e474/transformed/play-services-base-18.0.1/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e4c814792066f1fc7dd542b8fc3bde0b/transformed/play-services-tasks-18.0.1/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e4c814792066f1fc7dd542b8fc3bde0b/transformed/play-services-tasks-18.0.1/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/72daf70eeb1810e4ac82863138957869/transformed/play-services-basement-18.0.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/72daf70eeb1810e4ac82863138957869/transformed/play-services-basement-18.0.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e2913d16079ecd795d35ebd21770d0ec/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e2913d16079ecd795d35ebd21770d0ec/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.6.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/75d34ee0f7c46dc772ee671b0d9f9a57/transformed/activity-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.6.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/75d34ee0f7c46dc772ee671b0d9f9a57/transformed/activity-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.6.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/c03b5711d1b92c148ef97493df50e21c/transformed/activity-ktx-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.6.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/c03b5711d1b92c148ef97493df50e21c/transformed/activity-ktx-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/29f945a3b317c2da451831f38b3692b1/transformed/lifecycle-viewmodel-ktx-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/29f945a3b317c2da451831f38b3692b1/transformed/lifecycle-viewmodel-ktx-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.loader:loader:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/06715fd874cd9812eceab5de0c10c233/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/06715fd874cd9812eceab5de0c10c233/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/8318a1eeb4f13bf55dba248326b66acb/transformed/lifecycle-viewmodel-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/8318a1eeb4f13bf55dba248326b66acb/transformed/lifecycle-viewmodel-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e0b7468f2945c0527a272904f82a04d3/transformed/lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e0b7468f2945c0527a272904f82a04d3/transformed/lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-ktx:1.8.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/86d2ddf12eec971b3e991fdd5871c5ee/transformed/core-ktx-1.8.0/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.core:core-ktx:1.8.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/86d2ddf12eec971b3e991fdd5871c5ee/transformed/core-ktx-1.8.0/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/a78a707ccdf61b56b0be188427d0558c/transformed/lifecycle-runtime-ktx-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/a78a707ccdf61b56b0be188427d0558c/transformed/lifecycle-runtime-ktx-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/6d5ebfdb881d25b4a4a2acc0b9121d3e/transformed/savedstate-ktx-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/6d5ebfdb881d25b4a4a2acc0b9121d3e/transformed/savedstate-ktx-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.2.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/0dd9f492afb8a50a86e359f5d6acda9d/transformed/savedstate-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.2.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/0dd9f492afb8a50a86e359f5d6acda9d/transformed/savedstate-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/a095b535d8c541c6e44f2bffccf6fb84/transformed/recyclerview-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/a095b535d8c541c6e44f2bffccf6fb84/transformed/recyclerview-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.4.2] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/b05c470d3f4feac9e543df2e79ff55e6/transformed/appcompat-resources-1.4.2/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.4.2] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/b05c470d3f4feac9e543df2e79ff55e6/transformed/appcompat-resources-1.4.2/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/f8f8e7992511073ca5292378ea5bd88e/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/f8f8e7992511073ca5292378ea5bd88e/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/d6e44a7b85459281231290342cc724a7/transformed/emoji2-views-helper-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2-views-helper:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/d6e44a7b85459281231290342cc724a7/transformed/emoji2-views-helper-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/5d00fb896e587e055a50eafb297803c5/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/5d00fb896e587e055a50eafb297803c5/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/500766e79ad040e96a8c6ec6afac8a4b/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/500766e79ad040e96a8c6ec6afac8a4b/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/78db6909d82b12371cea03b28eb45213/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/78db6909d82b12371cea03b28eb45213/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/b32a1958faa0268f872a3ca4a69a0815/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/b32a1958faa0268f872a3ca4a69a0815/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/269866e44f1679704c05a22004bd96f5/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/269866e44f1679704c05a22004bd96f5/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.8.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/6418c0cc63a7c3bfb2d68dd43a32cf6b/transformed/core-1.8.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.8.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/6418c0cc63a7c3bfb2d68dd43a32cf6b/transformed/core-1.8.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/85968db88edcf3bb1a8ca9d1d120de35/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/85968db88edcf3bb1a8ca9d1d120de35/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e44061604b05eec77adf483bffd85fb0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e44061604b05eec77adf483bffd85fb0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e7194f86fcb1e7dce91f96e3e1e30423/transformed/lifecycle-process-2.4.0/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e7194f86fcb1e7dce91f96e3e1e30423/transformed/lifecycle-process-2.4.0/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/89e23446302fe8d2b7b44a28e00a4b08/transformed/startup-runtime-1.0.0/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/89e23446302fe8d2b7b44a28e00a4b08/transformed/startup-runtime-1.0.0/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/bec4a5db1de597c1cffd185ee9ef7016/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/bec4a5db1de597c1cffd185ee9ef7016/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/f60ad24a5263459a58e7bae861b48a44/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/f60ad24a5263459a58e7bae861b48a44/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/a633dfd89b1ce59c4cdd4a023ab51426/transformed/lifecycle-livedata-core-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/a633dfd89b1ce59c4cdd4a023ab51426/transformed/lifecycle-livedata-core-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/166d8944c3d75b1cff8bb276f6429e6b/transformed/core-runtime-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/166d8944c3d75b1cff8bb276f6429e6b/transformed/core-runtime-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/d83189a816d932a46931c06bc672e412/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/d83189a816d932a46931c06bc672e412/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/06c0de05be1d7b07fa7c8604eba58308/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/06c0de05be1d7b07fa7c8604eba58308/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.1.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e55619f778647f1259a7caa718355443/transformed/annotation-experimental-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.1.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e55619f778647f1259a7caa718355443/transformed/annotation-experimental-1.1.0/AndroidManifest.xml:20:5-22:41
+	android:targetSdkVersion
+		INJECTED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/jorgealonsoromodevivarrosas/Documents/Universidad/9no/aplicacioneMoviles/proyectOne/wear/src/main/AndroidManifest.xml
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/9e095364f6286d9e9e54418eda71e474/transformed/play-services-base-18.0.1/AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/9e095364f6286d9e9e54418eda71e474/transformed/play-services-base-18.0.1/AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/9e095364f6286d9e9e54418eda71e474/transformed/play-services-base-18.0.1/AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/9e095364f6286d9e9e54418eda71e474/transformed/play-services-base-18.0.1/AndroidManifest.xml:20:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/72daf70eeb1810e4ac82863138957869/transformed/play-services-basement-18.0.0/AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/72daf70eeb1810e4ac82863138957869/transformed/play-services-basement-18.0.0/AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/72daf70eeb1810e4ac82863138957869/transformed/play-services-basement-18.0.0/AndroidManifest.xml:22:13-58
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:26:9-34:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e7194f86fcb1e7dce91f96e3e1e30423/transformed/lifecycle-process-2.4.0/AndroidManifest.xml:26:9-34:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e7194f86fcb1e7dce91f96e3e1e30423/transformed/lifecycle-process-2.4.0/AndroidManifest.xml:26:9-34:20
+MERGED from [androidx.startup:startup-runtime:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/89e23446302fe8d2b7b44a28e00a4b08/transformed/startup-runtime-1.0.0/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/89e23446302fe8d2b7b44a28e00a4b08/transformed/startup-runtime-1.0.0/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:30:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:28:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:29:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:27:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:31:13-33:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:33:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.0.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/55e8b1f1042cff234fe9b661a8b3ae40/transformed/emoji2-1.0.0/AndroidManifest.xml:32:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.4.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e7194f86fcb1e7dce91f96e3e1e30423/transformed/lifecycle-process-2.4.0/AndroidManifest.xml:31:13-33:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.4.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e7194f86fcb1e7dce91f96e3e1e30423/transformed/lifecycle-process-2.4.0/AndroidManifest.xml:33:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.4.0] /Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/e7194f86fcb1e7dce91f96e3e1e30423/transformed/lifecycle-process-2.4.0/AndroidManifest.xml:32:17-78

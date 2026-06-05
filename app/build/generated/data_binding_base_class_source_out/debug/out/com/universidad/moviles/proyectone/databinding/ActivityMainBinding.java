@@ -4,10 +4,10 @@ package com.universidad.moviles.proyectone.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.ScrollView;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.google.android.material.button.MaterialButton;
@@ -20,7 +20,10 @@ import java.lang.String;
 
 public final class ActivityMainBinding implements ViewBinding {
   @NonNull
-  private final ConstraintLayout rootView;
+  private final ScrollView rootView;
+
+  @NonNull
+  public final MaterialButton buttonOpenChat;
 
   @NonNull
   public final MaterialButton buttonSend;
@@ -37,11 +40,12 @@ public final class ActivityMainBinding implements ViewBinding {
   @NonNull
   public final TextInputLayout textInputLayout;
 
-  private ActivityMainBinding(@NonNull ConstraintLayout rootView,
+  private ActivityMainBinding(@NonNull ScrollView rootView, @NonNull MaterialButton buttonOpenChat,
       @NonNull MaterialButton buttonSend, @NonNull TextInputEditText editTextInput,
       @NonNull TextView labelDisplay, @NonNull TextView labelTitle,
       @NonNull TextInputLayout textInputLayout) {
     this.rootView = rootView;
+    this.buttonOpenChat = buttonOpenChat;
     this.buttonSend = buttonSend;
     this.editTextInput = editTextInput;
     this.labelDisplay = labelDisplay;
@@ -51,7 +55,7 @@ public final class ActivityMainBinding implements ViewBinding {
 
   @Override
   @NonNull
-  public ConstraintLayout getRoot() {
+  public ScrollView getRoot() {
     return rootView;
   }
 
@@ -76,6 +80,12 @@ public final class ActivityMainBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.buttonOpenChat;
+      MaterialButton buttonOpenChat = ViewBindings.findChildViewById(rootView, id);
+      if (buttonOpenChat == null) {
+        break missingId;
+      }
+
       id = R.id.buttonSend;
       MaterialButton buttonSend = ViewBindings.findChildViewById(rootView, id);
       if (buttonSend == null) {
@@ -106,8 +116,8 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityMainBinding((ConstraintLayout) rootView, buttonSend, editTextInput,
-          labelDisplay, labelTitle, textInputLayout);
+      return new ActivityMainBinding((ScrollView) rootView, buttonOpenChat, buttonSend,
+          editTextInput, labelDisplay, labelTitle, textInputLayout);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

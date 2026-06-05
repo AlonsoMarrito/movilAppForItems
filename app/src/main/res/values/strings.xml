@@ -6,6 +6,15 @@
     <string name="button_send">Enviar</string>
     <string name="label_placeholder">(El texto aparecerá aquí)</string>
     <string name="dialog_title_success">Éxito</string>
-    <string name="dialog_message_success">El texto se copió al label correctamente.</string>
+    <string name="dialog_message_success">Esto es lo que escribiste:\n\n%1$s</string>
+    <string name="dialog_message_empty">No escribiste nada. El cuadro de texto quedó vacío.</string>
     <string name="dialog_button_ok">Aceptar</string>
+    <string name="button_open_chat">Chat con el reloj</string>
+    <string name="chat_title_phone">Chat con el reloj</string>
+    <string name="chat_hint">Escribe un mensaje…</string>
+    <string name="chat_send">Enviar</string>
+    <string name="chat_empty">Escribe un mensaje</string>
+    <string name="chat_sender_watch">Reloj</string>
+    <string name="chat_welcome_phone">Chat listo. Los mensajes del reloj aparecerán aquí.</string>
+    <string name="chat_not_connected">Reloj no conectado: %1$s</string>
 </resources>

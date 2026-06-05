@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-merged_res-29:/raw_notification_beep.wav.flat",
+        "source": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-main-31:/raw/notification_beep.wav"
+    },
+    {
+        "merged": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-merged_res-29:/drawable_bg_chat_received.xml.flat",
+        "source": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-main-31:/drawable/bg_chat_received.xml"
+    },
+    {
+        "merged": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-merged_res-29:/layout_item_chat_received.xml.flat",
+        "source": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-main-31:/layout/item_chat_received.xml"
+    },
+    {
+        "merged": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-merged_res-29:/drawable_bg_chat_sent.xml.flat",
+        "source": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-main-31:/drawable/bg_chat_sent.xml"
+    },
+    {
+        "merged": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-merged_res-29:/layout_activity_sensor.xml.flat",
+        "source": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-main-31:/layout/activity_sensor.xml"
+    },
+    {
+        "merged": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-merged_res-29:/drawable_ic_launcher.xml.flat",
+        "source": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-main-31:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-merged_res-29:/layout_activity_sonido.xml.flat",
+        "source": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-main-31:/layout/activity_sonido.xml"
+    },
+    {
+        "merged": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-merged_res-29:/layout_item_chat_sent.xml.flat",
+        "source": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-main-31:/layout/item_chat_sent.xml"
+    },
+    {
+        "merged": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-merged_res-29:/layout_activity_main.xml.flat",
+        "source": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-main-31:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.universidad.moviles.proyectone.wear-merged_res-29:/layout_activity_main.xml.flat",
+        "source": "com.universidad.moviles.proyectone.wear-main-31:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-merged_res-29:/layout_activity_chat.xml.flat",
+        "source": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-main-31:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-merged_res-29:/layout_prueba.xml.flat",
+        "source": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.wear-main-31:/layout/prueba.xml"
+    }
+]

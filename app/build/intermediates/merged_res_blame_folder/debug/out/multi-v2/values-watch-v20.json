@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.universidad.moviles.proyectone.app-mergeDebugResources-2:/values-watch-v20/values-watch-v20.xml",
+            "outputFile": "com.universidad.moviles.proyectone.app-mergeDebugResources-25:/values-watch-v20/values-watch-v20.xml",
             "map": [
                 {
-                    "source": "/private/var/folders/l8/l5qx_b5n7zsgwjwm45yjx8kr0000gn/T/cursor-sandbox-cache/ca194ad7ea21c235ecd97976b4ab0769/gradle/caches/transforms-3/60b492a510ec931c8abbf232e0a5612c/transformed/appcompat-1.6.1/res/values-watch-v20/values-watch-v20.xml",
+                    "source": "/Users/jorgealonsoromodevivarrosas/.gradle/caches/transforms-3/323fe7bc867a5cfc4dd07e6b5c563700/transformed/appcompat-1.4.2/res/values-watch-v20/values-watch-v20.xml",
                     "from": {
                         "startLines": "2,5,8",
                         "startColumns": "4,4,4",

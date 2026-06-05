@@ -1,13 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="android_wear_capabilities" translatable="false">
+        <item>message_capability</item>
+    </string-array>
     <color name="md_theme_on_primary">#FFFFFF</color>
+    <color name="md_theme_on_surface">#1A1C1E</color>
+    <color name="md_theme_on_surface_variant">#42474E</color>
     <color name="md_theme_primary">#006A60</color>
     <color name="md_theme_primary_container">#9EF2E5</color>
     <color name="md_theme_secondary">#4A635E</color>
     <string name="app_name">ProyectOne</string>
+    <string name="button_open_chat">Chat con el reloj</string>
     <string name="button_send">Enviar</string>
+    <string name="chat_empty">Escribe un mensaje</string>
+    <string name="chat_hint">Escribe un mensaje…</string>
+    <string name="chat_not_connected">Reloj no conectado: %1$s</string>
+    <string name="chat_send">Enviar</string>
+    <string name="chat_sender_watch">Reloj</string>
+    <string name="chat_title_phone">Chat con el reloj</string>
+    <string name="chat_welcome_phone">Chat listo. Los mensajes del reloj aparecerán aquí.</string>
     <string name="dialog_button_ok">Aceptar</string>
-    <string name="dialog_message_success">El texto se copió al label correctamente.</string>
+    <string name="dialog_message_empty">No escribiste nada. El cuadro de texto quedó vacío.</string>
+    <string name="dialog_message_success">Esto es lo que escribiste:\n\n%1$s</string>
     <string name="dialog_title_success">Éxito</string>
     <string name="hint_input">Caja de texto</string>
     <string name="label_placeholder">(El texto aparecerá aquí)</string>
