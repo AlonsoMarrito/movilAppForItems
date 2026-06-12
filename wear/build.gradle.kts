@@ -47,4 +47,5 @@ dependencies {
     implementation("androidx.constraintlayout:constraintlayout:2.1.4")
     implementation("androidx.recyclerview:recyclerview:1.2.1")
     implementation("com.google.android.gms:play-services-wearable:18.0.0")
+    implementation("com.android.volley:volley:1.2.1")
 }

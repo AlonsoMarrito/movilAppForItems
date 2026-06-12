@@ -44,4 +44,11 @@
     <string name="oximetria_resultado">SpO2: %1$d%% | Pulso: %2$d bpm</string>
     <string name="oximetria_sin_sensor">Sensor no disponible en este dispositivo</string>
     <string name="oximetria_permiso_denegado">Permiso de sensores corporales denegado</string>
+    <string name="api_hint">Pulsa GET o POST para probar la API</string>
+    <string name="button_http_get">HTTP GET</string>
+    <string name="button_http_post">HTTP POST</string>
+    <string name="api_loading">Consultando API…</string>
+    <string name="api_get_ok">GET OK:\n%1$s</string>
+    <string name="api_post_ok">POST OK:\n%1$s</string>
+    <string name="api_error">Error API: %1$s</string>
 </resources>
