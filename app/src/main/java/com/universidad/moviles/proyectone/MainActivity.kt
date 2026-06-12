@@ -3,10 +3,12 @@ package com.universidad.moviles.proyectone
 import android.content.Intent
 import android.os.Bundle
 import android.view.View
+import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.google.android.material.snackbar.Snackbar
 import com.universidad.moviles.proyectone.api.ApiHttpHelper
+import com.universidad.moviles.proyectone.api.Registro
 import com.universidad.moviles.proyectone.api.RegistrosAdapter
 import com.universidad.moviles.proyectone.chat.ChatActivity
 import com.universidad.moviles.proyectone.databinding.ActivityMainBinding
@@ -44,8 +46,6 @@ class MainActivity : AppCompatActivity() {
         if (intent.getBooleanExtra(EXTRA_OPEN_CHAT, false)) {
             openChat()
         }
-
-        consultarRegistros()
     }
 
     private fun openChat() {
@@ -68,6 +68,7 @@ class MainActivity : AppCompatActivity() {
                         R.string.api_get_success,
                         registros.size
                     )
+                    mostrarAlertaRegistros(registros)
                 }
             },
             onError = { error ->
@@ -105,10 +106,9 @@ class MainActivity : AppCompatActivity() {
                     )
                     Snackbar.make(
                         binding.root,
-                        getString(R.string.api_post_success, registro.id),
+                        getString(R.string.api_post_added),
                         Snackbar.LENGTH_SHORT
                     ).show()
-                    consultarRegistros()
                 }
             },
             onError = { error ->
@@ -119,6 +119,26 @@ class MainActivity : AppCompatActivity() {
                 }
             }
         )
+    }
+
+    private fun mostrarAlertaRegistros(registros: List<Registro>) {
+        val mensaje = if (registros.isEmpty()) {
+            getString(R.string.registros_empty)
+        } else {
+            registros.joinToString(separator = "\n\n") { registro ->
+                getString(
+                    R.string.api_alert_item,
+                    registro.id,
+                    registro.contenido
+                )
+            }
+        }
+
+        AlertDialog.Builder(this)
+            .setTitle(getString(R.string.api_alert_title, registros.size))
+            .setMessage(mensaje)
+            .setPositiveButton(R.string.dialog_button_ok) { dialog, _ -> dialog.dismiss() }
+            .show()
     }
 
     private fun setApiLoading(loading: Boolean) {

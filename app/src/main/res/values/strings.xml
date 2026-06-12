@@ -14,6 +14,10 @@
     <string name="api_sending">Enviando mensaje…</string>
     <string name="api_get_success">%1$d registro(s) cargados correctamente</string>
     <string name="api_post_success">Mensaje guardado con id %1$d</string>
+    <string name="api_post_added">Texto agregado al array. Pulsa GET para ver todos.</string>
+    <string name="api_alert_title">Array completo (%1$d)</string>
+    <string name="api_alert_item">%1$d. %2$s</string>
+    <string name="dialog_button_ok">Aceptar</string>
     <string name="api_error">Error: %1$s</string>
     <string name="api_empty_message">Escribe un mensaje antes de enviar</string>
     <string name="registros_empty">No hay registros. Envía un mensaje con POST.</string>

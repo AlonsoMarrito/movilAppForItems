@@ -4,9 +4,9 @@ const cors = require("cors");
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-// Almacenamiento provisional en memoria (sin base de datos)
+// Array provisional en memoria (sin base de datos)
 let registros = [
-  { id: 1, titulo: "Registro inicial", contenido: "Backend provisional de ProyectOne" },
+  { id: 1, titulo: "Inicial", contenido: "Primer mensaje del array" },
 ];
 
 app.use(cors());
@@ -22,8 +22,9 @@ app.get("/api/datos", (req, res) => {
 });
 
 app.post("/api/datos", (req, res) => {
-  const titulo = req.body?.titulo?.trim() || "Sin titulo";
-  const contenido = req.body?.contenido?.trim() || "Sin contenido";
+  const texto = (req.body?.contenido || req.body?.texto || "").trim();
+  const titulo = (req.body?.titulo || texto).trim() || "Sin titulo";
+  const contenido = texto || "Sin contenido";
 
   const nuevo = {
     id: registros.length + 1,
