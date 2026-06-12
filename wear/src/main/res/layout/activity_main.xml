@@ -91,37 +91,6 @@
                     android:minHeight="52dp"
                     android:text="@string/button_sonido" />
 
-                <TextView
-                    android:id="@+id/labelApiResult"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="10dp"
-                    android:background="#1A3A5A"
-                    android:gravity="center"
-                    android:minHeight="40dp"
-                    android:padding="6dp"
-                    android:text="@string/api_hint"
-                    android:textColor="@android:color/white"
-                    android:textSize="10sp" />
-
-                <Button
-                    android:id="@+id/buttonHttpGet"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:minHeight="48dp"
-                    android:text="@string/button_http_get"
-                    android:textSize="11sp" />
-
-                <Button
-                    android:id="@+id/buttonHttpPost"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:minHeight="48dp"
-                    android:text="@string/button_http_post"
-                    android:textSize="11sp" />
-
             </LinearLayout>
         </ScrollView>
 

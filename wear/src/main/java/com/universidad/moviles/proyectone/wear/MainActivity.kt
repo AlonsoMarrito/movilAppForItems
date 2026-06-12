@@ -17,7 +17,6 @@ import android.view.View
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
-import com.universidad.moviles.proyectone.wear.api.ApiHttpHelper
 import com.universidad.moviles.proyectone.wear.chat.ChatActivity
 import com.universidad.moviles.proyectone.wear.databinding.ActivityMainBinding
 import com.universidad.moviles.proyectone.wear.wearable.EmulatorPeerBridge
@@ -80,9 +79,6 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
                 updateConnectionLabel(connected, detail)
             }
         }
-
-        binding.buttonHttpGet.setOnClickListener { executeHttpGet() }
-        binding.buttonHttpPost.setOnClickListener { executeHttpPost() }
 
         refreshConnectionStatus()
     }
@@ -217,40 +213,6 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
 
     private fun openChat() {
         startActivity(Intent(this, ChatActivity::class.java))
-    }
-
-    private fun executeHttpGet() {
-        binding.labelApiResult.text = getString(R.string.api_loading)
-        ApiHttpHelper.executeGet(
-            context = this,
-            onSuccess = { response ->
-                binding.labelApiResult.text = getString(
-                    R.string.api_get_ok,
-                    response.take(120)
-                )
-            },
-            onError = { error ->
-                binding.labelApiResult.text = getString(R.string.api_error, error)
-            }
-        )
-    }
-
-    private fun executeHttpPost() {
-        binding.labelApiResult.text = getString(R.string.api_loading)
-        ApiHttpHelper.executePost(
-            context = this,
-            titulo = "Prueba desde reloj",
-            contenido = "Datos enviados con POST desde Wear OS",
-            onSuccess = { response ->
-                binding.labelApiResult.text = getString(
-                    R.string.api_post_ok,
-                    response.take(120)
-                )
-            },
-            onError = { error ->
-                binding.labelApiResult.text = getString(R.string.api_error, error)
-            }
-        )
     }
 
     companion object {
