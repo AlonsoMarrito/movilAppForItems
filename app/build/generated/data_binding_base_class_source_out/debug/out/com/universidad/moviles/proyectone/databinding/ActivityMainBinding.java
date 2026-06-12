@@ -4,12 +4,15 @@ package com.universidad.moviles.proyectone.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.ScrollView;
+import android.widget.ProgressBar;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.coordinatorlayout.widget.CoordinatorLayout;
+import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
+import com.google.android.material.appbar.MaterialToolbar;
 import com.google.android.material.button.MaterialButton;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
@@ -20,42 +23,60 @@ import java.lang.String;
 
 public final class ActivityMainBinding implements ViewBinding {
   @NonNull
-  private final ScrollView rootView;
+  private final CoordinatorLayout rootView;
+
+  @NonNull
+  public final MaterialButton buttonHttpGet;
+
+  @NonNull
+  public final MaterialButton buttonHttpPost;
 
   @NonNull
   public final MaterialButton buttonOpenChat;
 
   @NonNull
-  public final MaterialButton buttonSend;
-
-  @NonNull
   public final TextInputEditText editTextInput;
 
   @NonNull
-  public final TextView labelDisplay;
+  public final TextView labelApiStatus;
 
   @NonNull
-  public final TextView labelTitle;
+  public final TextView labelRegistrosEmpty;
+
+  @NonNull
+  public final ProgressBar progressApi;
+
+  @NonNull
+  public final RecyclerView recyclerRegistros;
 
   @NonNull
   public final TextInputLayout textInputLayout;
 
-  private ActivityMainBinding(@NonNull ScrollView rootView, @NonNull MaterialButton buttonOpenChat,
-      @NonNull MaterialButton buttonSend, @NonNull TextInputEditText editTextInput,
-      @NonNull TextView labelDisplay, @NonNull TextView labelTitle,
-      @NonNull TextInputLayout textInputLayout) {
+  @NonNull
+  public final MaterialToolbar toolbar;
+
+  private ActivityMainBinding(@NonNull CoordinatorLayout rootView,
+      @NonNull MaterialButton buttonHttpGet, @NonNull MaterialButton buttonHttpPost,
+      @NonNull MaterialButton buttonOpenChat, @NonNull TextInputEditText editTextInput,
+      @NonNull TextView labelApiStatus, @NonNull TextView labelRegistrosEmpty,
+      @NonNull ProgressBar progressApi, @NonNull RecyclerView recyclerRegistros,
+      @NonNull TextInputLayout textInputLayout, @NonNull MaterialToolbar toolbar) {
     this.rootView = rootView;
+    this.buttonHttpGet = buttonHttpGet;
+    this.buttonHttpPost = buttonHttpPost;
     this.buttonOpenChat = buttonOpenChat;
-    this.buttonSend = buttonSend;
     this.editTextInput = editTextInput;
-    this.labelDisplay = labelDisplay;
-    this.labelTitle = labelTitle;
+    this.labelApiStatus = labelApiStatus;
+    this.labelRegistrosEmpty = labelRegistrosEmpty;
+    this.progressApi = progressApi;
+    this.recyclerRegistros = recyclerRegistros;
     this.textInputLayout = textInputLayout;
+    this.toolbar = toolbar;
   }
 
   @Override
   @NonNull
-  public ScrollView getRoot() {
+  public CoordinatorLayout getRoot() {
     return rootView;
   }
 
@@ -80,15 +101,21 @@ public final class ActivityMainBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.buttonOpenChat;
-      MaterialButton buttonOpenChat = ViewBindings.findChildViewById(rootView, id);
-      if (buttonOpenChat == null) {
+      id = R.id.buttonHttpGet;
+      MaterialButton buttonHttpGet = ViewBindings.findChildViewById(rootView, id);
+      if (buttonHttpGet == null) {
         break missingId;
       }
 
-      id = R.id.buttonSend;
-      MaterialButton buttonSend = ViewBindings.findChildViewById(rootView, id);
-      if (buttonSend == null) {
+      id = R.id.buttonHttpPost;
+      MaterialButton buttonHttpPost = ViewBindings.findChildViewById(rootView, id);
+      if (buttonHttpPost == null) {
+        break missingId;
+      }
+
+      id = R.id.buttonOpenChat;
+      MaterialButton buttonOpenChat = ViewBindings.findChildViewById(rootView, id);
+      if (buttonOpenChat == null) {
         break missingId;
       }
 
@@ -98,15 +125,27 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
-      id = R.id.labelDisplay;
-      TextView labelDisplay = ViewBindings.findChildViewById(rootView, id);
-      if (labelDisplay == null) {
+      id = R.id.labelApiStatus;
+      TextView labelApiStatus = ViewBindings.findChildViewById(rootView, id);
+      if (labelApiStatus == null) {
         break missingId;
       }
 
-      id = R.id.labelTitle;
-      TextView labelTitle = ViewBindings.findChildViewById(rootView, id);
-      if (labelTitle == null) {
+      id = R.id.labelRegistrosEmpty;
+      TextView labelRegistrosEmpty = ViewBindings.findChildViewById(rootView, id);
+      if (labelRegistrosEmpty == null) {
+        break missingId;
+      }
+
+      id = R.id.progressApi;
+      ProgressBar progressApi = ViewBindings.findChildViewById(rootView, id);
+      if (progressApi == null) {
+        break missingId;
+      }
+
+      id = R.id.recyclerRegistros;
+      RecyclerView recyclerRegistros = ViewBindings.findChildViewById(rootView, id);
+      if (recyclerRegistros == null) {
         break missingId;
       }
 
@@ -116,8 +155,15 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityMainBinding((ScrollView) rootView, buttonOpenChat, buttonSend,
-          editTextInput, labelDisplay, labelTitle, textInputLayout);
+      id = R.id.toolbar;
+      MaterialToolbar toolbar = ViewBindings.findChildViewById(rootView, id);
+      if (toolbar == null) {
+        break missingId;
+      }
+
+      return new ActivityMainBinding((CoordinatorLayout) rootView, buttonHttpGet, buttonHttpPost,
+          buttonOpenChat, editTextInput, labelApiStatus, labelRegistrosEmpty, progressApi,
+          recyclerRegistros, textInputLayout, toolbar);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

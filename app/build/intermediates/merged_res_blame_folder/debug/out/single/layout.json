@@ -1,18 +1,26 @@
 [
     {
-        "merged": "com.universidad.moviles.proyectone.app-mergeDebugResources-26:/layout/activity_chat.xml",
-        "source": "com.universidad.moviles.proyectone.app-main-29:/layout/activity_chat.xml"
+        "merged": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.app-mergeDebugResources-26:/layout/activity_chat.xml",
+        "source": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.app-main-29:/layout/activity_chat.xml"
     },
     {
-        "merged": "com.universidad.moviles.proyectone.app-mergeDebugResources-26:/layout/item_chat_received.xml",
-        "source": "com.universidad.moviles.proyectone.app-main-29:/layout/item_chat_received.xml"
+        "merged": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.app-mergeDebugResources-26:/layout/item_chat_received.xml",
+        "source": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.app-main-29:/layout/item_chat_received.xml"
     },
     {
-        "merged": "com.universidad.moviles.proyectone.app-mergeDebugResources-26:/layout/item_chat_sent.xml",
-        "source": "com.universidad.moviles.proyectone.app-main-29:/layout/item_chat_sent.xml"
+        "merged": "com.universidad.moviles.proyectone.app-mergeDebugResources-26:/layout/item_registro.xml",
+        "source": "com.universidad.moviles.proyectone.app-main-29:/layout/item_registro.xml"
+    },
+    {
+        "merged": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.app-mergeDebugResources-26:/layout/activity_main.xml",
+        "source": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.app-main-29:/layout/activity_main.xml"
     },
     {
         "merged": "com.universidad.moviles.proyectone.app-mergeDebugResources-26:/layout/activity_main.xml",
         "source": "com.universidad.moviles.proyectone.app-main-29:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.app-mergeDebugResources-26:/layout/item_chat_sent.xml",
+        "source": "/Users/jorgealonsoromodevivarrosas/.gradle/daemon/8.2/com.universidad.moviles.proyectone.app-main-29:/layout/item_chat_sent.xml"
     }
 ]

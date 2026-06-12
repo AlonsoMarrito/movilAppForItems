@@ -2653,9 +2653,10 @@ id bounceBoth
 id bounceEnd
 id bounceStart
 id buttonChatSend
+id buttonHttpGet
+id buttonHttpPost
 id buttonOpenChat
 id buttonPanel
-id buttonSend
 id cache_measures
 id callMeasure
 id cancel_button
@@ -2797,8 +2798,8 @@ id italic
 id item_touch_helper_previous_elevation
 id jumpToEnd
 id jumpToStart
-id labelDisplay
-id labelTitle
+id labelApiStatus
+id labelRegistrosEmpty
 id labeled
 id layout
 id left
@@ -2905,12 +2906,14 @@ id percent
 id pin
 id position
 id postLayout
+id progressApi
 id progress_circular
 id progress_horizontal
 id radio
 id ratio
 id rectangles
 id recyclerChat
+id recyclerRegistros
 id reverseSawtooth
 id right
 id rightToLeft
@@ -3002,6 +3005,9 @@ id text2
 id textEnd
 id textInputLayout
 id textMessage
+id textRegistroContenido
+id textRegistroId
+id textRegistroTitulo
 id textSender
 id textSpacerNoButtons
 id textSpacerNoTitle
@@ -3021,6 +3027,7 @@ id title
 id titleDividerNoCustom
 id title_template
 id toggle
+id toolbar
 id top
 id topPanel
 id touch_outside
@@ -3168,6 +3175,7 @@ layout design_text_input_end_icon
 layout design_text_input_start_icon
 layout item_chat_received
 layout item_chat_sent
+layout item_registro
 layout m3_alert_dialog
 layout m3_alert_dialog_actions
 layout m3_alert_dialog_title
@@ -3271,12 +3279,23 @@ string abc_shareactionprovider_share_with
 string abc_shareactionprovider_share_with_application
 string abc_toolbar_collapse_description
 string androidx_startup
+string api_alert_item
+string api_alert_title
+string api_empty_message
+string api_error
+string api_get_success
+string api_hint
+string api_loading
+string api_post_added
+string api_post_success
+string api_sending
 string app_name
 string appbar_scrolling_view_behavior
 string bottom_sheet_behavior
 string bottomsheet_action_expand_halfway
+string button_http_get
+string button_http_post
 string button_open_chat
-string button_send
 string character_counter_content_description
 string character_counter_overflowed_content_description
 string character_counter_pattern
@@ -3308,20 +3327,15 @@ string common_open_on_phone
 string common_signin_button_text
 string common_signin_button_text_long
 string dialog_button_ok
-string dialog_message_empty
-string dialog_message_success
-string dialog_title_success
 string error_icon_content_description
 string exposed_dropdown_menu_content_description
 string fab_transformation_scrim_behavior
 string fab_transformation_sheet_behavior
 string hide_bottom_view_on_scroll_behavior
-string hint_input
+string hint_mensaje_api
 string icon_content_description
 string item_view_role_description
 string label
-string label_placeholder
-string label_title
 string m3_ref_typeface_brand_medium
 string m3_ref_typeface_brand_regular
 string m3_ref_typeface_plain_medium
@@ -3398,7 +3412,12 @@ string path_password_eye
 string path_password_eye_mask_strike_through
 string path_password_eye_mask_visible
 string path_password_strike_through
+string registros_empty
 string search_menu_title
+string section_api_subtitle
+string section_api_title
+string section_registros_title
+string section_reloj_title
 string status_bar_notification_info_overflow
 style AlertDialog_AppCompat
 style AlertDialog_AppCompat_Light
@@ -4605,6 +4624,7 @@ styleable ViewPager2 android_orientation
 styleable ViewStubCompat android_id android_layout android_inflatedId
 styleable ViewTransition android_id SharedValue SharedValueId clearsTag duration ifTagNotSet ifTagSet motionInterpolator motionTarget onStateTransition pathMotionArc setsTag transitionDisable upDuration viewTransitionMode
 styleable include constraintSet
+xml network_security_config
 xml standalone_badge
 xml standalone_badge_gravity_bottom_end
 xml standalone_badge_gravity_bottom_start
